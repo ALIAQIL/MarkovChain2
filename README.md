@@ -107,3 +107,4 @@ All 6 parts executed successfully. The project demonstrates:
 - Computing model evaluation metrics (log-likelihood, perplexity)
 - Generating text through probabilistic sampling
 - Extending to higher-order (n-gram) Markov models
+# MarkovChain2
